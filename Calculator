@@ -1,0 +1,22 @@
+while True:
+    choice = input("Enter symbol (+, -, *, /) or 'exit' to stop: ")
+
+    if choice == 'exit':
+        print("Closing calculator...")
+        break
+
+    num1 = int(input("First number: "))
+    num2 = int(input("Second number: "))
+
+    if choice == "+":
+        print("Result: ", num1 + num2)
+    elif choice == "-":
+        print("Result: ", num1 - num2)
+    elif choice == "*":
+        print("Result: ", num1 * num2)
+    elif choice == "/":
+        print("Result: ", num1 / num2)
+    else:
+        print("Invalid Choice!")
+    
+    print("-" * 20)
